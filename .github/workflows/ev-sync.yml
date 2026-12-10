@@ -82,7 +82,7 @@ jobs:
 
           wb = openpyxl.load_workbook(
               'ev_subsidy.xlsx',
-              read_only=True,
+              read_only=False,
               data_only=True
           )
 
