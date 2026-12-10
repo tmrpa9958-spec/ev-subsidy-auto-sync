@@ -93,9 +93,13 @@ jobs:
           models = list(wb['모델별_지방비'].values)[1:]
 
           ids = {r[0] for r in regions if r[0]}
-          assert len(ids) == 161, 'Region count mismatch'
+          print('REGION ROWS:', len(regions))
+          print('UNIQUE IDS:', len(ids))
+          print('FIRST ROWS:', regions[:3])
+          print('LAST ROWS:', regions[-3:])
+          assert len(ids) == 161, f'Region count mismatch: {len(ids)}'
           assert len(models) > 1000, 'Model data missing'
-
+          
           print('VALIDATION SUCCESS')
           print('REGIONS:', len(ids))
           print('MODEL ROWS:', len(models))
